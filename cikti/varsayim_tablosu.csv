@@ -1,0 +1,9 @@
+parametre,nasil_uretildi,kaynak_turu
+"Yıllık talep, ort. günlük talep, günlük std",M5 son 365 gün,Gerçek veri
+Satış fiyatı,"sell_prices.csv, mağazadaki son fiyat",Gerçek veri
+Birim maliyet,"Son fiyat x U(0,60-0,80), seed sabit (abc_urun_secimi.py)",Türetilmiş (oran varsayım)
+Stoksuzluk maliyeti,Birim kâr marjı x senaryo çarpanı,Türetilmiş (çarpan varsayım)
+Başlangıç stoğu,"Ort. günlük talep x 7 gün, yukarı yuvarlama",Türetilmiş (kural varsayım)
+Elde tutma maliyeti,Birim maliyet x yıllık oran (senaryo),Varsayım
+Sipariş maliyeti,Senaryo başına sabit değer (USD),Varsayım
+Tedarik süresi,Senaryo başına kesikli olasılık dağılımı,Varsayım
